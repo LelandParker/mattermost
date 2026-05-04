@@ -54,7 +54,7 @@
     "dotenv": "17.2.3",
     "luxon": "3.7.2",
     "mime-types": "3.0.2",
-    "uuid": "13.0.0"
+    "uuid": "14.0.0"
   },
   "devDependencies": {
     "@rollup/plugin-typescript": "12.3.0",
